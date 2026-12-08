@@ -1,0 +1,333 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Arun Brahma | Machine Learning Engineer</title>
+    <meta
+      name="description"
+      content="Arun Brahma is a Senior Machine Learning Engineer at Walmart with expertise in Gen AI, LLM fine-tuning, RAG systems, and multi-agent architectures."
+    />
+    <meta name="keywords" content="Machine Learning Engineer, Gen AI, LLM, RAG, ML Consultant, Arun Brahma" />
+    <meta name="author" content="Arun Brahma" />
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="Arun Brahma | Machine Learning Engineer" />
+    <meta
+      property="og:description"
+      content="Senior Machine Learning Engineer at Walmart with expertise in Gen AI, LLM fine-tuning, and multi-agent architectures."
+    />
+    <meta property="og:image" content="https://arunbrahma.com/assets/arun_brahma.png" />
+    <meta property="og:url" content="https://arunbrahma.com/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Arun Brahma" />
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Arun Brahma | Machine Learning Engineer" />
+    <meta name="twitter:description" content="Senior Machine Learning Engineer at Walmart with expertise in Gen AI, LLM fine-tuning, and multi-agent architectures." />
+    <meta name="twitter:image" content="https://arunbrahma.com/assets/arun_brahma.png" />
+
+    <link rel="canonical" href="https://arunbrahma.com/" />
+    <meta name="theme-color" content="#ffffff" />
+
+    <!-- Premium serif webfont -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,wght@0,400;0,600;0,700;1,400&amp;display=swap"
+    />
+
+    <!-- JSON-LD Structured Data: WebSite -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "name": "Arun Brahma",
+      "alternateName": "arunbrahma.com",
+      "url": "https://arunbrahma.com/",
+      "description": "Personal website of Arun Brahma",
+      "author": {
+        "@type": "Person",
+        "@id": "https://arunbrahma.com/#person",
+        "name": "Arun Brahma"
+      },
+      "publisher": {
+        "@type": "Person",
+        "@id": "https://arunbrahma.com/#person",
+        "name": "Arun Brahma"
+      }
+    }
+    </script>
+
+    <!-- JSON-LD Structured Data: ProfilePage with Person -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "ProfilePage",
+      "mainEntity": {
+        "@type": "Person",
+        "@id": "https://arunbrahma.com/#person",
+        "name": "Arun Brahma",
+        "jobTitle": "Senior Machine Learning Engineer",
+        "image": "https://arunbrahma.com/assets/arun_brahma.png",
+        "worksFor": {
+          "@type": "Organization",
+          "name": "Walmart Global Tech"
+        },
+        "description": "Senior Machine Learning Engineer with expertise in Gen AI, LLM fine-tuning, RAG systems, and multi-agent architectures.",
+        "url": "https://arunbrahma.com/",
+        "email": "contact@arunbrahma.com",
+        "sameAs": [
+          "https://www.wikidata.org/wiki/Q137993989",
+          "https://www.linkedin.com/in/iamarunbrahma",
+          "https://github.com/iamarunbrahma",
+          "https://medium.com/@iamarunbrahma",
+          "https://huggingface.co/heliosbrahma"
+        ],
+        "knowsAbout": [
+          "Machine Learning",
+          "Large Language Models",
+          "Retrieval Augmented Generation",
+          "Multi-Agent Systems",
+          "Natural Language Processing",
+          "Gen AI",
+          "Deep Learning",
+          "Python",
+          "PyTorch",
+          "Transformers"
+        ]
+      }
+    }
+    </script>
+
+    <style>
+      :root {
+        --bg: #ffffff;
+        --text: #1f1d1b;
+        --muted: #6e6a64;
+        --rule: #e7e3dc;
+        --link: #14538d;
+        --link-hover: #0d3a64;
+      }
+
+      * { box-sizing: border-box; }
+      html { -webkit-text-size-adjust: 100%; }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--text);
+        font-family: "Source Serif 4", Georgia, Cambria, "Times New Roman", Times, serif;
+        font-size: 19px;
+        line-height: 1.72;
+        font-feature-settings: "kern", "liga";
+        -webkit-font-smoothing: antialiased;
+        text-rendering: optimizeLegibility;
+      }
+
+      .wrap { max-width: 800px; margin: 0 auto; padding: 64px 24px 88px; }
+
+      a {
+        color: var(--link);
+        text-decoration: underline;
+        text-decoration-thickness: 1px;
+        text-underline-offset: 2.5px;
+        transition: color 0.15s ease;
+      }
+      a:hover { color: var(--link-hover); }
+
+      .header { display: flex; gap: 26px; align-items: center; }
+      .avatar {
+        width: 116px; height: 116px; border-radius: 8px;
+        object-fit: cover; flex-shrink: 0;
+        border: 1px solid rgba(0, 0, 0, 0.1);
+      }
+      h1 { font-size: 35px; font-weight: 600; line-height: 1.12; margin: 0 0 6px; letter-spacing: -0.012em; }
+      .role { color: var(--muted); font-style: italic; font-size: 18px; margin: 0 0 12px; }
+      .social { margin: 0; font-size: 16px; }
+
+      hr { border: none; border-top: 1px solid var(--rule); margin: 34px 0; }
+
+      h2 {
+        font-size: 15px; font-weight: 600; margin: 0 0 18px;
+        text-transform: uppercase; letter-spacing: 0.14em; color: var(--muted);
+      }
+      p { margin: 0 0 16px; }
+
+      .interests { margin: 0 0 18px; }
+      .kicker {
+        display: block;
+        text-transform: uppercase; letter-spacing: 0.14em;
+        font-size: 13px; font-weight: 600; color: var(--muted);
+        margin-bottom: 3px;
+      }
+      section { margin-bottom: 6px; }
+
+      .item { margin-bottom: 26px; }
+      .item-head { display: flex; align-items: center; flex-wrap: wrap; gap: 8px; }
+      .logo {
+        width: 26px; height: 26px;
+        object-fit: contain; flex-shrink: 0;
+      }
+      .item-title { font-weight: 600; font-size: 19px; }
+      .item-role { color: var(--muted); font-style: italic; font-size: 16px; white-space: nowrap; }
+      .item-links { margin-left: auto; font-size: 15px; }
+      .item-links a { margin-left: 16px; white-space: nowrap; }
+      ul { margin: 9px 0 0; padding-left: 22px; }
+      li { margin: 6px 0; }
+      .item > p { margin: 9px 0 0; }
+
+      footer {
+        margin-top: 44px; padding-top: 20px; border-top: 1px solid var(--rule);
+        font-size: 15px; color: var(--muted);
+      }
+
+      @media (max-width: 540px) {
+        .item-role { flex-basis: 100%; padding-left: 34px; margin-top: -6px; }
+      }
+
+      @media (max-width: 480px) {
+        body { font-size: 18px; }
+        .wrap { padding: 44px 20px 64px; }
+        .header { flex-direction: column; text-align: center; }
+        .role { font-size: 16px; }
+        .item-links { margin-left: 0; }
+        .item-links a:first-child { margin-left: 0; }
+      }
+    </style>
+  </head>
+  <body>
+    <main class="wrap">
+      <header class="header">
+        <img
+          class="avatar"
+          src="assets/arun_brahma.webp"
+          alt="Portrait of Arun Brahma"
+          width="116"
+          height="116"
+        />
+        <div>
+          <h1>Arun Brahma</h1>
+          <p class="role">Senior ML Engineer, Walmart Global Tech</p>
+          <p class="social">
+            <a href="mailto:contact@arunbrahma.com">Email</a> &middot;
+            <a href="https://www.linkedin.com/in/iamarunbrahma" target="_blank" rel="noreferrer noopener">LinkedIn</a> &middot;
+            <a href="https://github.com/iamarunbrahma" target="_blank" rel="noreferrer noopener">GitHub</a> &middot;
+            <a href="consultation.html" target="_blank" rel="noreferrer noopener">Consultation</a>
+          </p>
+        </div>
+      </header>
+
+      <hr />
+
+      <section id="about">
+        <p class="interests">
+          <span class="kicker">Research Interests</span>
+          Multi-agent systems &middot; Reinforcement learning (RLVR) &middot; Agentic RAG
+        </p>
+
+        <p>LLMs are reshaping every workflow, from code generation to RAG-powered enterprise search. I firmly believe Gen AI will democratize intelligence, amplify human creativity, and accelerate discovery to drive smarter decisions, equitable opportunity, and compounding prosperity worldwide.</p>
+        <p>I build production ML and Gen AI systems across retail, finance, and healthcare, with open-source contributions to <a href="https://github.com/microsoft/autogen/pull/4500" target="_blank" rel="noreferrer noopener">Microsoft&rsquo;s AutoGen</a>, <a href="https://github.com/huggingface/transformers/pull/22663" target="_blank" rel="noreferrer noopener">HuggingFace Transformers</a>, <a href="https://github.com/run-llama/llama_index/pull/17270" target="_blank" rel="noreferrer noopener">LlamaIndex</a>, and <a href="https://github.com/optuna/optuna/pull/5865" target="_blank" rel="noreferrer noopener">Optuna</a>.</p>
+        <p>I am a Senior Machine Learning Engineer at Walmart Global Tech, working on agentic commerce and multi-agent AI systems.</p>
+        <p>Curious about my reading habits? Slide over to <a href="shelf.html">Bookshelf</a>.</p>
+      </section>
+
+      <hr />
+
+      <section id="work">
+        <h2>Work Experience</h2>
+
+        <div class="item">
+          <div class="item-head">
+            <img class="logo" src="assets/walmart.webp" alt="Walmart Global Tech logo" width="26" height="26" loading="lazy" />
+            <span class="item-title">Walmart Global Tech</span>
+            <span class="item-role">Senior ML Engineer</span>
+          </div>
+          <p>Building multi-agent AI and retrieval systems for agentic commerce and shopping workflows.</p>
+        </div>
+
+        <div class="item">
+          <div class="item-head">
+            <img class="logo" src="assets/citi.webp" alt="Citi logo" width="26" height="26" loading="lazy" />
+            <span class="item-title">Citi</span>
+            <span class="item-role">Lead ML Engineer</span>
+          </div>
+          <p>Built enterprise conversational analytics and natural-language-to-SQL systems over complex financial data with governance and access controls.</p>
+        </div>
+
+        <div class="item">
+          <div class="item-head">
+            <img class="logo" src="assets/carelon.webp" alt="Carelon Global Solutions logo" width="26" height="26" loading="lazy" />
+            <span class="item-title">Carelon Global Solutions</span>
+            <span class="item-role">Senior ML Engineer</span>
+          </div>
+          <p>Designed production conversational AI and retrieval-augmented generation pipelines for healthcare and insurance policy support.</p>
+        </div>
+
+        <div class="item">
+          <div class="item-head">
+            <img class="logo" src="assets/accenture.webp" alt="Accenture logo" width="26" height="26" loading="lazy" />
+            <span class="item-title">Accenture</span>
+            <span class="item-role">Data Scientist</span>
+          </div>
+          <p>Built large-scale production machine learning pipelines for customer churn prediction and personalization.</p>
+        </div>
+      </section>
+
+      <hr />
+
+      <section id="projects">
+        <h2>Personal Projects</h2>
+
+        <div class="item">
+          <div class="item-head">
+            <span class="item-title">Shift</span>
+            <span class="item-links">
+              <a href="https://code.arunbrahma.com/" target="_blank" rel="noreferrer noopener">Website &#8599;</a>
+            </span>
+          </div>
+          <p>Built an AI coding agent that plans, writes, runs, and verifies full-stack web apps inside an in-browser Node.js and Vite runtime, with bring-your-own-key support (Gemini, Claude, OpenAI), MCP connectors, and automated layout and code checks.</p>
+        </div>
+
+        <div class="item">
+          <div class="item-head">
+            <span class="item-title">Vision Parse</span>
+            <span class="item-links">
+              <a href="https://github.com/iamarunbrahma/vision-parse" target="_blank" rel="noreferrer noopener">GitHub &#8599;</a>
+              <a href="https://pypi.org/project/vision-parse/" target="_blank" rel="noreferrer noopener">PyPI &#8599;</a>
+            </span>
+          </div>
+          <p>Open-source Python library that turns scanned and regular PDFs into markdown (text, tables, images, LaTeX) using Vision LLMs, reaching 92% accuracy on 100 arXiv papers versus 67% for Microsoft&rsquo;s MarkItDown.</p>
+        </div>
+
+        <div class="item">
+          <div class="item-head">
+            <span class="item-title">Purr</span>
+            <span class="item-links">
+              <a href="https://purr.arunbrahma.com" target="_blank" rel="noreferrer noopener">Website &#8599;</a>
+              <a href="https://github.com/iamarunbrahma/purr" target="_blank" rel="noreferrer noopener">GitHub &#8599;</a>
+            </span>
+          </div>
+          <p>Free, open-source macOS dictation and meeting-notes app built in Swift on Apple Silicon with NVIDIA Parakeet TDT, OpenAI Whisper, speaker diarization, and local Gemma 4 E2B - reaching 3.2% WER (96.8% accuracy) completely offline with zero cloud data transfer.</p>
+        </div>
+
+        <div class="item">
+          <div class="item-head">
+            <span class="item-title">QLoRA Fine-Tuning (Falcon-7B)</span>
+            <span class="item-links">
+              <a href="https://github.com/iamarunbrahma/finetuned-qlora-falcon7b-medical" target="_blank" rel="noreferrer noopener">GitHub &#8599;</a>
+              <a href="https://medium.com/@iamarunbrahma/fine-tuning-of-falcon-7b-large-language-model-using-qlora-on-mental-health-dataset-aa290eb6ec85" target="_blank" rel="noreferrer noopener">Medium &#8599;</a>
+            </span>
+          </div>
+          <p>Fine-tuned a Falcon-7B LLM with QLoRA on mental health dialogues with PII removed, reaching a 0.37 ROUGE-1 score on unseen queries.</p>
+        </div>
+      </section>
+
+      <footer>
+        Say hello at <a href="mailto:contact@arunbrahma.com">contact@arunbrahma.com</a>
+      </footer>
+    </main>
+  </body>
+</html>
